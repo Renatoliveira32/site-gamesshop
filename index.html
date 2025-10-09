@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game shop - A sua loja de games</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Games Shop</h1>
+            <nav aria-label="Menu principal">
+                <ul>
+                    <li>
+                        <a href="#sobre">Sobre a loja</a>
+                    </li>
+                    <li>
+                        <a href="#contact">Contato</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section id="sobre">
+        <div class="container">
+            <img class="store-front" src="./images/loja.jpg" alt="Fachada da loja Games Shop" />
+            <div>
+                <h2>Sobre a loja</h2>
+                <p>
+                    A Games Shop é uma loja especializada na venda de jogos e consoles. Fundada em 2023, nossa missão é
+                    proporcionar aos gamers a melhor experiência, oferecendo produtos de qualidade, atendimento
+                    personalizado e as últimas novidades do universo dos games.
+                </p>
+                <p>
+                    Nossa equipe é composta por entusiastas de jogos que estão sempre prontos para ajudar você a
+                    encontrar o jogo perfeito ou o console ideal para suas necessidades. Além disso, oferecemos
+                    promoções exclusivas e eventos especiais para nossos clientes.
+                </p>
+                <ul class="brands-list" aria-label="Marcas parceiras">
+                    <li><img src="./images/nintendo.png" alt="Nintendo"></li>
+                    <li><img src="./images/playstation.png" alt="PlayStation"></li>
+                    <li><img src="./images/xbox.png" alt="Xbox"></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <div class="container">
+            <h2>Contato</h2>
+            <div class="contact-methods">
+                <div>
+                    <h3>Fale conosco</h3>
+                    <form autocomplete="off">
+                        <label for="nome">Nome</label>
+                        <input id="nome" name="nome" type="text" placeholder="Seu nome" required />
+                        <label for="email">E-mail</label>
+                        <input id="email" name="email" type="email" placeholder="Seu e-mail" required />
+                        <label for="telefone">Telefone</label>
+                        <input id="telefone" name="telefone" type="tel" placeholder="Seu telefone (opcional)" />
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" placeholder="Sua mensagem" required></textarea>
+                        <button type="submit">Enviar</button>
+                    </form>
+                </div>
+                <div>
+                    <h3>Nos acompanhe</h3>
+                    <ul class="social-list" aria-label="Redes sociais">
+                        <li><a href="https://facebook.com" target="_blank" rel="noopener" title="Siga-nos no Facebook">
+                            <img src="./images/facebook.png" alt="Facebook">
+                        </a></li>
+                        <li><a href="https://instagram.com" target="_blank" rel="noopener" title="Siga-nos no Instagram">
+                            <img src="./images/instagram.png" alt="Instagram">
+                        </a></li>
+                        <li><a href="https://youtube.com" target="_blank" rel="noopener" title="Siga-nos no YouTube">
+                            <img src="./images/youtube.png" alt="YouTube">
+                        </a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Venha até nós</h3>
+                    <address>
+                        Rua JavaScript, 123 - Centro, São Paulo - SP
+                    </address>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p>
+                &copy; Games Shop 2023 - todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
